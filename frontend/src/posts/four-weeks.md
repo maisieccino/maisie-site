@@ -58,4 +58,4 @@ I realise this took a tangent, but the key takeaway is that I’m finally gettin
 
 🎥 TikTok: [@maisieccino](https://tiktok.com/@maisieccino?ref=blog.mbell.dev)
 
-![](/src/assets/img/posts/imported/8DA93EC4-0D5F-4DFB-BE8F-6F68BFD16D32.jpeg)
+![](../assets/img/posts/imported/8DA93EC4-0D5F-4DFB-BE8F-6F68BFD16D32.jpeg)

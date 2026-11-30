@@ -23,7 +23,7 @@ One of the first things to think about when using Terraform is where to store yo
 
 Fortunately, Hashicorp offer a hosted version of Terraform which is free for invididuals. As well as looking after your Terraform state, it can perform Terraform runs remotely, meaning that you can just push code to Git and they will generate the "plan" (a bit like a dry run, updates the state with what the infrastructure is like right now, and calculates what changes will be made), and with one click, actually applies the plan too.
 
-![](/src/assets/img/posts/imported/image--1-.png)
+![](../assets/img/posts/imported/image--1-.png)
 
 The Terraform development lifecycle. The "backend" is where the Terraform state is stored, be this a local file, a cloud storage bucket, or a hosted service.
 

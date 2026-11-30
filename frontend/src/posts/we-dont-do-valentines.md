@@ -21,7 +21,7 @@ Our story has always been far from any regular relationship, and I love how wond
 
 Our relationship is ours, we share and show our love for each other in our own ways. Why should we limit that to the one day that the card companies tell us to? We put a lot more emphasis on our anniversary as that’s a much more special day and personal to us. Last year, I recreated the meal we had on our first date (Phở), while Izzy made some fancy cocktails.
 
-![](/src/assets/img/posts/imported/DraggedImage.jpeg)
+![](../assets/img/posts/imported/DraggedImage.jpeg)
 
 And throughout the year, we constantly reaffirm our love for each other, whether that be by saying it, caring for each other, or even buying little gifts or showing that we’re thinking of each other. I think what we have is really special and I love not being bound to an arbitrary day.
 

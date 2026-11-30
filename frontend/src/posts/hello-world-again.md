@@ -32,7 +32,7 @@ To the future,
 
 Maisie
 
-![](/src/assets/img/posts/imported/IMG_1421.jpeg)
+![](../assets/img/posts/imported/IMG_1421.jpeg)
 
 ***
 
@@ -70,7 +70,7 @@ She/her pronouns right now, they seem the most comfortable to me.
 
 Kindly read the first couple of paragraphs of this article again.
 
-![](/src/assets/img/posts/imported/tempImage3XZyG1.gif)
+![](../assets/img/posts/imported/tempImage3XZyG1.gif)
 
 ***
 
