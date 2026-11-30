@@ -12,7 +12,6 @@ tags:
   - trans
 excerpt: ""
 readingTime: 2
-
 ---
 
 Two years ago, I took this little selfie, and ran it through a filter that promised to “make you look like the other (sic) gender”. This photo above was the result.
@@ -23,9 +22,9 @@ You see, two years ago, I was cooped up in my family home during the first Covid
 
 Today I’m doing a lot better.
 
-![](../assets/img/posts/imported/DraggedImage.jpeg)
+![](../assets/img/posts/imported/selfie-filter.jpeg)
 
-So much of the things I read online about people coming out as trans were so overwhelmingly negative. I saw stories and articles about how I was about to lose my family, my friends, my relationships, my job and my home, and be this unhappy husk of a human, pushing onwards in search of *gender* despite so many barriers. And this broke me at the time. Looking back, this should have been a moment of joy, of euphoria, that I’d finally started to work things out and start a journey of self discovery and body acceptance. But instead I was overwhelmed with all the terrible things that would absolutely definitely happen to me if I continued down this path.
+So much of the things I read online about people coming out as trans were so overwhelmingly negative. I saw stories and articles about how I was about to lose my family, my friends, my relationships, my job and my home, and be this unhappy husk of a human, pushing onwards in search of _gender_ despite so many barriers. And this broke me at the time. Looking back, this should have been a moment of joy, of euphoria, that I’d finally started to work things out and start a journey of self discovery and body acceptance. But instead I was overwhelmed with all the terrible things that would absolutely definitely happen to me if I continued down this path.
 
 The narrative of transition, especially in cis spaces, is incredibly sombre and mournful. And I just wish it wasn’t.
 

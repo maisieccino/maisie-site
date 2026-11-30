@@ -13,12 +13,11 @@ tags:
 excerpt: Reflecting on a busy and spectacular year full of changes, as well as
   discussing what it means to be visible.
 readingTime: 6
-
 ---
 
 Today, 31st March, marks one year since I fully came out as trans to everyone I knew, and changed my name on legal documents and online profiles. I wrote my original coming out [message](https://blog.mbell.dev/hello-world-again/) with shaky and doubtful hands, both excited and terrified about the future. 31st March is also, poetically, Trans Day Of Visibility. I did not choose this date accidentally.
 
-![](../assets/img/posts/imported/DraggedImage.jpeg)
+![](../assets/img/posts/imported/one-year-out.jpeg)
 
 Here’s how I’ve progressed; two years ago, one year ago, and this week:
 
@@ -58,9 +57,9 @@ Over the last year, I’ve managed to meet and make so many new friends in the t
 
 ## On Visibility
 
-Being visible is vital to me. Growing up, I did not really know trans people were, like, a *thing*, and I think that really stopped me from realising my feelings a lot sooner than I actually did. I spent so long feeling ashamed and scared, and needing to hide and repress myself, that it’s caused long-lasting trauma. I feel like being out and proud is so important to help others see themselves.
+Being visible is vital to me. Growing up, I did not really know trans people were, like, a _thing_, and I think that really stopped me from realising my feelings a lot sooner than I actually did. I spent so long feeling ashamed and scared, and needing to hide and repress myself, that it’s caused long-lasting trauma. I feel like being out and proud is so important to help others see themselves.
 
-Furthermore, I had many irrational thoughts when I was *contemplating* my gender (that makes it sound a lot more wise and sage than reality, which really was just me screaming internally for many hours). I worried that my life would be ruined or that I “wouldn’t ever be or look like a real woman” (which, really I shouldn’t have cared about, was not true for many reasons, and moreover, is no longer a concern). Seeing trans people surviving, thriving, and doing remarkable stuff—like seeing trans people who do cool art, do interesting stuff in the tech industry, or are accomplished sportspeople—would have really changed my outlook on things. Again, pretty irrational thoughts.
+Furthermore, I had many irrational thoughts when I was _contemplating_ my gender (that makes it sound a lot more wise and sage than reality, which really was just me screaming internally for many hours). I worried that my life would be ruined or that I “wouldn’t ever be or look like a real woman” (which, really I shouldn’t have cared about, was not true for many reasons, and moreover, is no longer a concern). Seeing trans people surviving, thriving, and doing remarkable stuff—like seeing trans people who do cool art, do interesting stuff in the tech industry, or are accomplished sportspeople—would have really changed my outlook on things. Again, pretty irrational thoughts.
 
 But I’ve always pledged to be pretty open and proud about my transness, as much as my personal safety allows. I believe it has a significant positive effect on myself and other people, especially those at the start of their journeys. Feeling that sense of community and togetherness, especially locally and at work, has been so important to me, and I’m deeply grateful for being part of a wonderful community of trans people at Apple .
 

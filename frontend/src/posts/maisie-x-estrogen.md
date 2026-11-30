@@ -11,14 +11,13 @@ tags:
   - lgbtq+
 excerpt: ""
 readingTime: 12
-
 ---
 
 ## Preface
 
 This is intended as a living (i.e., constantly updated) guide documenting all the changes, effects and feelings I’ve experience while undergoing hormone replacement therapy in the first few years of my medical transition. The guide is meant to present how I feel throughout as-is, and will try and reflect on other things that may have helped cause or enhance these effects.
 
-I think in transfem circles, there’s often a big emphasis on how important estrogen is, its effects, and the timing of when to start using it; and I think that this can often be really problematic. And especially in certain circles (e.g. Reddit), estrogen is touted as a panacea that will make you feel absolutely wonderful and people who are unable or don’t want to access *Hormone Replacement Therapy* can feel left out or feel invalidated. Even for current users of HRT, they can feel like they aren’t getting the “full effects” of their medication or feel like they’re “behind”.
+I think in transfem circles, there’s often a big emphasis on how important estrogen is, its effects, and the timing of when to start using it; and I think that this can often be really problematic. And especially in certain circles (e.g. Reddit), estrogen is touted as a panacea that will make you feel absolutely wonderful and people who are unable or don’t want to access _Hormone Replacement Therapy_ can feel left out or feel invalidated. Even for current users of HRT, they can feel like they aren’t getting the “full effects” of their medication or feel like they’re “behind”.
 
 Personally, I’ve dealt with a lot of stress and anxiety about my own hormone regimen because of this. When I first started patches and didn’t feel euphoric or amazing straight away (and instead just felt very tired), I was worried they just weren’t working properly. And around the six month mark I fervently started comparing my changes with others who were also at their six month mark, and despairing that things weren’t moving along as fast as I’d hoped.
 
@@ -30,13 +29,13 @@ To this effect, I hope that this guide helps to provide an objective overview of
 
 ### 0 months, June 2021
 
-![](../assets/img/posts/imported/DraggedImage.jpeg)
+![](../assets/img/posts/maisie-x-estrogen/1.jpeg)
 
-![](../assets/img/posts/imported/DraggedImage-1.jpeg)
+![](../assets/img/posts/maisie-x-estrogen/2.jpeg)
 
-![](../assets/img/posts/imported/DraggedImage-2.jpeg)
+![](../assets/img/posts/maisie-x-estrogen/3.jpeg)
 
-Day zero was absolutely terrifying. I’d just gone through a process to access a “bridging” prescription through the NHS and had to be brave and get my first ever blood tests. Having my first estrogen patch in my hand filled me with *so much* anxiety and doubt. All in all I think took me about three to four hours to put it on?
+Day zero was absolutely terrifying. I’d just gone through a process to access a “bridging” prescription through the NHS and had to be brave and get my first ever blood tests. Having my first estrogen patch in my hand filled me with _so much_ anxiety and doubt. All in all I think took me about three to four hours to put it on?
 
 Once I was wearing the patch I definitely felt relief, this was absolutely from finally doing it and taking the leap of faith. I did not feel different at all or notice any changes for the first few weeks, although I was incredibly tired especially for the first two weeks. This is a recurrent effect that seems to come back whenever my hormone levels are changing, but I know this isn’t the case for a lot of people.
 
@@ -44,7 +43,7 @@ After coming out and before starting hormones, I had a lot of better days and my
 
 ### 1-2 months, July/August 2021
 
-![](../assets/img/posts/imported/DraggedImage-3.jpeg)
+![](../assets/img/posts/maisie-x-estrogen/4.jpeg)
 
 In July, I had my first appointment with my private endocrinologist, which means that I have a good account of how I felt things were going at the time.
 
@@ -54,25 +53,25 @@ The body odour change was really noticeable and continued to change as my testos
 
 I lost a relative around this time, which was really quite hard on me and meant I had a lot of emotions and feelings to deal with. This could have contributed to, and exacerbated, the mood swings and emotional changes.
 
-I think around this time I mentioned that it felt like, “I could see the world in more colour, with more contrast”. I think this is tied a lot closer to my mental state than it is my hormone levels. I noticed later in the year when I had periods of low mood, that colour was definitely looking a lot less vibrant than before. There’s some research that seems to suggest that estrogen *can* increase the number of cones (colour receptors) in your eyes, but I don’t think that was the case here.
+I think around this time I mentioned that it felt like, “I could see the world in more colour, with more contrast”. I think this is tied a lot closer to my mental state than it is my hormone levels. I noticed later in the year when I had periods of low mood, that colour was definitely looking a lot less vibrant than before. There’s some research that seems to suggest that estrogen _can_ increase the number of cones (colour receptors) in your eyes, but I don’t think that was the case here.
 
 ### 3-4 months, September 2021
 
-![](../assets/img/posts/imported/DraggedImage-4.jpeg)
+![](../assets/img/posts/maisie-x-estrogen/5.jpeg)
 
-![](../assets/img/posts/imported/DraggedImage-5.jpeg)
+![](../assets/img/posts/maisie-x-estrogen/6.jpeg)
 
 At the end of August I had my first set of monitoring blood tests which showed results that, while not in my endocrinologist’s target ranges, were promising and on the right path. My GP responded by increasing my estrogen dosage. This did not have a noticeable effect for me.
 
-I had noticed increased breast mass and some increased fat growth on my hips and thighs, but nothing too noticeable. I did not notice any facial changes but my skin *felt* softer, despite not looking it. At some point in September I did begin taking better care of my skin, using product with niacinimide, which seems to work well with my skin, and this absolutely made a positive contribution.
+I had noticed increased breast mass and some increased fat growth on my hips and thighs, but nothing too noticeable. I did not notice any facial changes but my skin _felt_ softer, despite not looking it. At some point in September I did begin taking better care of my skin, using product with niacinimide, which seems to work well with my skin, and this absolutely made a positive contribution.
 
-I also began laser hair removal on my lower face in early September. This sparked a strong feeling of dysphoria while the burned follicles were enflamed, then a good deal of euphoria when they fell out and my face looked great for a week. *Laser hair removal, for me, has been the biggest contributor to my euphoria*. This is mainly because of how strongly my facial hair contributed to my dysphoric feelings, so seeing it go has been fantastic, despite it being a long and difficult process. I think that it actually has helped me more than estrogen itself!
+I also began laser hair removal on my lower face in early September. This sparked a strong feeling of dysphoria while the burned follicles were enflamed, then a good deal of euphoria when they fell out and my face looked great for a week. _Laser hair removal, for me, has been the biggest contributor to my euphoria_. This is mainly because of how strongly my facial hair contributed to my dysphoric feelings, so seeing it go has been fantastic, despite it being a long and difficult process. I think that it actually has helped me more than estrogen itself!
 
 Throughout this period I continued to have breast tenderness and soreness as the buds continued to expand and grow. As I have a rather wide rib cage, the appearance of this was rather deceiving and it made it look like less change was happening than there was. But also it is still early days at this point.
 
 ### \~6 months, November/December 2021
 
-![](../assets/img/posts/imported/DraggedImage-6.jpeg)
+![](../assets/img/posts/maisie-x-estrogen/7.jpeg)
 
 I was sent for another blood test at the end of November and the results seemed to show no progress despite the higher dose, which made my emotions spiral downwards really significantly for about a week. Until this point, I felt like things were going pretty well and was enjoying the changes, but this felt like a punch to the gut.
 
@@ -81,11 +80,11 @@ The endocrinologist explained that the test should have happened a day earlier a
 > I had a private follow up consultation with Maisie. She is doing fine. She has been on hormones now for almost 200 days and she has had some breast growth – roughly an A cup, her skin feels softer, more fat over hips and buttocks and subtle change in facial fat. She has noticed some change in her body odour. There has been no change in body hair. Her libido is much reduced, no longer having spontaneous \[REDACTED]. She definitely feels less dysphoric.\
 > Maisie mentioned that her sleep is a bit worse and occasionally feels a bit warmer.
 
-I was also struggling with Seasonal Affective Disorder around this time which did not help with emotional state. The sleep problems *can* be attributed to not having enough hormones in my body but there’s no clear link, this could also be anxiety or stress related.
+I was also struggling with Seasonal Affective Disorder around this time which did not help with emotional state. The sleep problems _can_ be attributed to not having enough hormones in my body but there’s no clear link, this could also be anxiety or stress related.
 
 ### \~7-8 months, January 2022
 
-![](../assets/img/posts/imported/DraggedImage-7.jpeg)
+![](../assets/img/posts/maisie-x-estrogen/8.jpeg)
 
 ![](../assets/img/posts/imported/DraggedImage-8.jpeg)
 
@@ -95,9 +94,9 @@ Mentally I’ve not been doing so well thanks to extenuating circumstances which
 
 My dose was raised once more on new years’ eve, and I instantly got very tired and emotional for the next few days. I wasn’t anxious or excited about this dose change, so again I believe this was due to hormone levels increasing in my body. I’ve noticed continual slow but gradual breast growth, although soreness is less common than before. It’s very common that this will start and stop as it does for many other trans femmes.
 
-In mid January I received my first injection of Triptorelin, a long-lasting medication that acts like *Gonadotropin-Releasing Hormone* (GnRH). This works by overstimulating the pituitary gland, which secretes *Lutenising Hormone* (LH) and *Follicle Stimulating Hormone*, until it stops producing either. LH is responsible for stimulating production of testosterone, and FSH is responsible for stimulating production of sperm. Therefore the medicine will almost completely halt testosterone production in the body. That overstimulation *does* causes an initial surge in testosterone production for a couple of weeks, and without extra antiandrogen medication, you can be in for a rough time. Guess who did not have any extra medication to take...?
+In mid January I received my first injection of Triptorelin, a long-lasting medication that acts like _Gonadotropin-Releasing Hormone_ (GnRH). This works by overstimulating the pituitary gland, which secretes _Lutenising Hormone_ (LH) and _Follicle Stimulating Hormone_, until it stops producing either. LH is responsible for stimulating production of testosterone, and FSH is responsible for stimulating production of sperm. Therefore the medicine will almost completely halt testosterone production in the body. That overstimulation _does_ causes an initial surge in testosterone production for a couple of weeks, and without extra antiandrogen medication, you can be in for a rough time. Guess who did not have any extra medication to take...?
 
-The first week has brought incredible tiredness, anger and irritability, gigantic mood swings, my hair and face is noticeably greasier, and I’ve noticed my body odour has returned to how it was before starting estrogen. Thankfully it *will* only last a short while, but the experience has not been great.
+The first week has brought incredible tiredness, anger and irritability, gigantic mood swings, my hair and face is noticeably greasier, and I’ve noticed my body odour has returned to how it was before starting estrogen. Thankfully it _will_ only last a short while, but the experience has not been great.
 
 ### 8 Months, February 2022
 
@@ -105,7 +104,7 @@ The first week has brought incredible tiredness, anger and irritability, giganti
 
 ![](../assets/img/posts/imported/Image-12-02-2022--17-39.jpeg)
 
-The Decapeptyl-triggered testosterone spike wore off towards the end of January 2022, which I noticed while out for a walk in the afternoon. It was an incredibly wonderful feeling, I think both being outside and having fresh air to help with my depressive spell, as well as the weather being great and me buying bubble tea, coincided with the *t-spike* lifting and enhancing how it felt. Although anecdotal reports from other people on the same class of medicine (GnRH agonists) match up with this.
+The Decapeptyl-triggered testosterone spike wore off towards the end of January 2022, which I noticed while out for a walk in the afternoon. It was an incredibly wonderful feeling, I think both being outside and having fresh air to help with my depressive spell, as well as the weather being great and me buying bubble tea, coincided with the _t-spike_ lifting and enhancing how it felt. Although anecdotal reports from other people on the same class of medicine (GnRH agonists) match up with this.
 
 It felt like a sudden wave of calmness washing over me, and even though I sat down on a bench with a transphobic sticker on it, it just didn’t seem to phase me. At the same time, I had noticed the masculine scent had dissipated and I did not feel quite as irritable or grouchy.
 
@@ -127,7 +126,7 @@ I shall continue tracking my changes now that I have mostly recovered from COVID
 
 As of early May 2022, I have been on continuous Estrogen medication for eleven months, and I have been on a full testosterone blocker for four months, and had received my second blocker injection in April.
 
-Changes seem to be less obvious to me at this point, other than reduced energy and a calmer mood, although prevailing life events and talking therapy have caused significant difficulties and bad mood spells. I feel less angry than I used to, for sure, and while I may be sad, I feel a lot more in tune with actually *what* emotions I’m going through and feel more able to communicate them to my partner and friends.
+Changes seem to be less obvious to me at this point, other than reduced energy and a calmer mood, although prevailing life events and talking therapy have caused significant difficulties and bad mood spells. I feel less angry than I used to, for sure, and while I may be sad, I feel a lot more in tune with actually _what_ emotions I’m going through and feel more able to communicate them to my partner and friends.
 
 Other than that, I don’t feel like I notice much difference physically in the last few months, but I’m sure comparing photos things are a bit more apparent. Breast growth seems to have accelerated somewhat since beginning blocker injections, but I am an impatient being! Fat redistribution is slower, but will absolutely take time.
 
