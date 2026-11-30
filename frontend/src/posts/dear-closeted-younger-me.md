@@ -11,7 +11,6 @@ tags:
   - trans
 excerpt: ""
 readingTime: 3
-
 ---
 
 About a year ago, I was cracking out of my trans denial phase and working out who I was. I was deeply closeted to everyone but my wonderful and supportive partner and a couple of other people close to me. Scrolling through Twitter, saw tweets from other trans femmes who were out, doing amazing things and otherwise just proudly living their lives.
@@ -28,4 +27,4 @@ A lot of my own dysphoria begins to creep back in when I look at things like blo
 
 I think that’s the most important message I’d give to myself a year ago. Stop trying to focus and fixate on other peoples’ journeys and stop trying to replicate them. Draw from the experience and anecdotes of others without me obsessing. Celebrate and lift up my peers without despairing that I have not had the same experience or results. My journey has had so many highs and lows and will continue to have them for years to come. And I’ve found out that it’s impossible to enjoy those high points when I’m comparing myself to others.
 
-![](../assets/img/posts/imported/DraggedImage.jpeg)
+![](../assets/img/posts/imported/dear-younger-closeted-me.jpeg)
