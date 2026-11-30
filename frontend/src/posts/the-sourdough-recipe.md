@@ -14,7 +14,7 @@ readingTime: 4
 
 This is the recipe I follow to make my own sourdough bread. It came about through a lot of trial and error, as well as experimenting with various amounts of water and flours, so I'd recommend using this as a starting point to create your own recipe!
 
-![](/src/assets/img/posts/imported/EC1A6118-20D3-4ABA-B693-341D9DBFBEB7.jpeg)
+![](../assets/img/posts/imported/EC1A6118-20D3-4ABA-B693-341D9DBFBEB7.jpeg)
 
 ## Equipment
 
@@ -52,7 +52,7 @@ This is the recipe I follow to make my own sourdough bread. It came about throug
 14. Bake for about 50 minutes, then reduce the temperate to 180 ºC and remove the lid of your cloche or pot, if you are using one.
 15. Bake for about 10 more minutes, then remove from the oven. Remove your bread from the pot or tray and place onto a wire rack to cool. Marvel and take some pictures of your pretty loaf! And then, you should wrap it in a slightly dampened tea cloth to stop it from becoming *too* crusty that you can't slice it!
 
-![](/src/assets/img/posts/imported/2444090B-A8B0-4379-B725-0FDA055ACC0E.jpeg)
+![](../assets/img/posts/imported/2444090B-A8B0-4379-B725-0FDA055ACC0E.jpeg)
 
 ## Things to experiment with
 

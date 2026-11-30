@@ -14,7 +14,7 @@ readingTime: 1
 
 ---
 
-![](/src/assets/img/posts/imported/940522C9-68E8-4FC7-B61B-A7DF7E66D9A5.jpeg)
+![](../assets/img/posts/imported/940522C9-68E8-4FC7-B61B-A7DF7E66D9A5.jpeg)
 
 Kombucha in progress.
 

@@ -20,19 +20,19 @@ Yeah, uh, this is a post about my upcoming Facial Feminisation Surgery…
 
 In about a week’s time I’ll be going under the knife with FacialTeam in Spain. They’ll be burring down and refining my forehead down, popping out some hair follicles and using it to fill in my hair line, and then trimming down my trachea a little too. Nothing too extreme, just enough to tone down the dysphoria to a much more gentle level.
 
-![Portrait photo of my face before FFS.](/src/assets/img/posts/imported/DraggedImage.jpeg)
+![Portrait photo of my face before FFS.](../assets/img/posts/imported/DraggedImage.jpeg)
 
 Portrait photo of my face before FFS.
 
-![Portrait visualisation of what my face could look like after FFS.](/src/assets/img/posts/imported/DraggedImage-1.jpeg)
+![Portrait visualisation of what my face could look like after FFS.](../assets/img/posts/imported/DraggedImage-1.jpeg)
 
 Portrait visualisation of what my face could look like after FFS.
 
-![Profile photo of my face before FFS](/src/assets/img/posts/imported/DraggedImage-2.jpeg)
+![Profile photo of my face before FFS](../assets/img/posts/imported/DraggedImage-2.jpeg)
 
 Profile photo of my face before FFS
 
-![Profile visualisation of FFS, showing a reduced forehead profile, reduced trachea, and hair coverage on the temples.](/src/assets/img/posts/imported/DraggedImage-3.jpeg)
+![Profile visualisation of FFS, showing a reduced forehead profile, reduced trachea, and hair coverage on the temples.](../assets/img/posts/imported/DraggedImage-3.jpeg)
 
 Profile visualisation of FFS, showing a reduced forehead profile, reduced trachea, and hair coverage on the temples.
 

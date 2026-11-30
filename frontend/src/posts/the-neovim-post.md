@@ -21,7 +21,7 @@ I think there's something really satisfying and enjoyable about taking a tool yo
 
 This is the blog post about Neovim.
 
-![A Neovim window with a "popup" window showing a tool called LazyGit](/src/assets/img/pasted_image_20251024165421.png)
+![A Neovim window with a "popup" window showing a tool called LazyGit](../assets/img/pasted_image_20251024165421.png)
 A Neovim window with a "popup" window showing a tool called LazyGit
 
 ## What even is Neovim?
@@ -52,7 +52,7 @@ My configuration files are available on [GitHub](https://github.com/maisieccino/
 
 ### The dashboard
 
-![My Neovim dashboard screen. Showing a chart, shortcuts and a pixellated image](/src/assets/img/pasted_image_20251025141217.png)
+![My Neovim dashboard screen. Showing a chart, shortcuts and a pixellated image](../assets/img/pasted_image_20251025141217.png)
 My Neovim dashboard screen. Showing a chart, shortcuts and a pixellated image
 
 Running `nvim` brings up my home dashboard. This is powered by a plugin called [Snacks.nvim](https://github.com/folke/snacks.nvim/), which provides a whole bunch of pickers, file explorers, and even image support. I use a program called `chafa` to render a photo I took in Spain as text, just because it looks pretty. A list of actions lets me jump straight into parts of the program I use often. I then built a small Go program, which reads in my daily journal notes, grabs how much water and exercise I've done, then prints it out as a pretty chart. This helps me stay on track with my habits! The library I use is called [ntcharts](https://github.com/NimbleMarkets/ntcharts), for those that want to build their own.
@@ -61,17 +61,17 @@ Finally, a little display at the bottom lists any GitHub notifications I have. A
 
 ### Coding
 
-![A split window showing CSS code, javscript code as well as a search window.](/src/assets/img/pasted_image_20251025142344.png)
+![A split window showing CSS code, javscript code as well as a search window.](../assets/img/pasted_image_20251025142344.png)
 A split window showing CSS code, javscript code as well as a search window.
 
 Editing code in Neovim feels really comfortable for me! It already works pretty well out of the box, and then there's a really good ecosystem of plugins that make it even better. Neovim supports the _Language Server Protocol_, a standard way for text editors to talk with servers that provide information about the code being edited. This includes formatting, finding symbols (variables and function names) and where things are defined and used. TreeSitter is a library built into Neovim that lets it build _Abstract Syntax Trees_. This means that the library is able to take a piece of code, parse it and understand hierarchy, symbols and the general flow of the code. The "tree" it creates is this big list of all the different symbols and any sub-symbols. This lets Neovim set syntax highlighting, and what the code actually _means_, so that you can easily jump around it with your fancy Vim key movements. The image below shows some Typescript code, with the syntax tree printed on the right hand side.
 
-![A screenshot of Neovim with the syntax tree printed on the right hand side.](/src/assets/img/pasted_image_20251025143042.png)
+![A screenshot of Neovim with the syntax tree printed on the right hand side.](../assets/img/pasted_image_20251025143042.png)
 A screenshot of Neovim with the syntax tree printed on the right hand side.
 
 A few plugins I also find useful. I can surround text with brackets, quotes, etc just by typing `sa[`. I have a shortcut set to show me the "outline" of my code, a list of all the functions and classes and variables so I can easily navigate a file. `[space] + v` will comment out a line. `blink.cmp` adds a really fast and handy popup window for autocompleting my text. There's even a tool called `tabs-vs-spaces.nvim` so that you don't have to care about mixing the two up or using the wrong one - it will just fix it. Finally, `glance.nvim` lets me "peek" at the definition of a variable/function, or where it's being used, without losing my place in the file I'm editing.
 
-![A screenshot showing a glance pop up, displaying a list of references to a function](/src/assets/img/pasted_image_20251025143703.png)
+![A screenshot showing a glance pop up, displaying a list of references to a function](../assets/img/pasted_image_20251025143703.png)
 A screenshot showing a glance pop up, displaying a list of references to a function
 
 ### Note-taking
@@ -80,17 +80,17 @@ In my [Obsidian](https://mbell.dev/post/how-i-work-obsidian/) post, I talked abo
 
 Using `render-markdown.nvim`, my text is set out a bit nicer. Callouts, tables and bullet points/checkboxes are all pretty and aligned. `no-neck-pain.nvim` crops the editor window to a nice width for writing and reading text. `Snacks.nvim` will render images in the terminal, and even take LaTeX and render it! The result is a really delightful note-taking experience which is fast and straightforward. It makes me actually _want_ to write stuff down.
 
-![Editing notes (and this blog post!) in Neovim.](/src/assets/img/pasted_image_20251025144045.png)
+![Editing notes (and this blog post!) in Neovim.](../assets/img/pasted_image_20251025144045.png)
 Editing notes (and this blog post!) in Neovim.
 
 ### Working with GitHub
 
 `Octo.nvim` is a plugin I've really enjoyed using lately. It allows you to fetch pull requests and issues from GitHub and interact with them, straight from Neovim! You can take a PR, and even review it line by line in your editor. It's honestly incredible.
 
-![A PR conversation in Octo.](/src/assets/img/pasted_image_20251025144900.png)
+![A PR conversation in Octo.](../assets/img/pasted_image_20251025144900.png)
 A PR conversation in Octo.
 
-![Looking at a PR change](/src/assets/img/pasted_image_20251025144716.png)
+![Looking at a PR change](../assets/img/pasted_image_20251025144716.png)
 Looking at a PR change
 
 Honestly, finding this and using it blew my mind.
@@ -99,7 +99,7 @@ Honestly, finding this and using it blew my mind.
 
 Finally, maybe the coolest thing I've been able to get working in Neovim. By combining a set of plugins--`quarto`, `molten`, and `jupytext`--I've been able to get a working setup for reading, editing and running entire Jupyter notebooks, as if they were just markdown files. [This](https://github.com/benlubas/molten-nvim/blob/main/docs/Notebook-Setup.md) guide explains the process well.
 
-![A screenshot of a graph generated from a Jupyter notebooks](/src/assets/img/pasted_image_20251025145728.png)
+![A screenshot of a graph generated from a Jupyter notebooks](../assets/img/pasted_image_20251025145728.png)
 A screenshot of a graph generated from a Jupyter notebooks
 
 The experience is a little bit buggy but it's honestly so cool.

@@ -18,13 +18,13 @@ You may have noticed that the NaCl Twitter page and podcast images get a bit of 
 
 We poured our heart and soul into this design and project, and hope that this effort is apparent to you, the listeners.
 
-![](/src/assets/img/posts/imported/Preview-1.png)
+![](../assets/img/posts/imported/Preview-1.png)
 
 The NaCl design system
 
 ## Typeface
 
-![](/src/assets/img/posts/imported/Type.png)
+![](../assets/img/posts/imported/Type.png)
 
 Apercu Bold, typeface for NaCl.
 
@@ -34,7 +34,7 @@ Our chosen typeface works beautifully as our logotype, representing our brand on
 
 ## Colour
 
-![](/src/assets/img/posts/imported/Color.png)
+![](../assets/img/posts/imported/Color.png)
 
 The two NaCl colours, #000000 and #FFFFFF.
 
@@ -44,7 +44,7 @@ Ultimately, we decided less is more, and chose a stark, bright white, against a 
 
 ## Podcast Image
 
-![](/src/assets/img/posts/imported/Logo.png)
+![](../assets/img/posts/imported/Logo.png)
 
 The image is something we think is very special. It culminates the entire ethos of NaCl, including fixing the spelling, and showing the faces behind the voices. We use a stark, striking red to remove the erroneous logos and place the correct logo below. It took us the whole of 10 minutes to make.
 
