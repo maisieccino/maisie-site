@@ -73,13 +73,54 @@ h1:not(.title)[data-type="coffee"]::before {
 p,
 .body,
 .pcode,
-li {
+li,
+ol {
   font-family: var(--var-font-family-body);
   font-size: 1.2rem;
   font-weight: 500;
-  margin-block-start: 1.2rem;
+  margin-block-start: 1rem;
+}
+@media (max-width: 70rem) {
+  p,
+  .body,
+  .pcode,
+  li,
+  ol {
+    font-size: 1.1rem;
+  }
+}
+ol p {
+  margin-block-start: 0;
+}
+
+blockquote {
+  border-left: 5px solid var(--var-green);
+  padding-left: 1rem;
+  border-radius: 0.5rem;
+}
+@media (max-width: 70rem) {
+  blockquote {
+    margin-inline-start: 0.25rem;
+    margin-inline-end: 0.25rem;
+  }
+}
+
+p,
+.body,
+.pcode {
+  margin-block-start: 1.75rem;
+  line-height: 140%;
 }
 
 .pcode {
   font-family: var(--var-font-family-code);
+}
+
+hr {
+  background-color: var(--var-green);
+  border-radius: 0.5rem;
+  color: var(--var-green);
+  margin: 2rem 0;
+  border-style: solid;
+  height: 0.25rem;
 }
