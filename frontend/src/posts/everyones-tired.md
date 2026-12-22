@@ -21,6 +21,8 @@ The number of orders coming in starts to increase sharply. The machine takes up 
 
 ---
 
+## WTF are you talking about Maisie...
+
 ![Two graphs showing stress levels versus time. On the left, a mix of hard and easy tasks allows stress to ebb and flow. On the right, all complex tasks just makes stress climb without relief.](../assets/img/posts/everyones-tired/graphs.png)
 
 This is a pattern happening in many industries right now. Companies are constantly aiming to automate their labour away from workers, and reduce the cost of production. Workers are expensive, unreliable, and _human_! AI is _far_ from the first example of this happening—just look at the origin of the word "luddites" for an early example[^3]—but here I think it's noticeably affecting white collar workers especially in the tech industry itself. AI products aim to approximate the work and thinking of a person, without an actual person. A simulacrum. Bosses then leave behind reduced workforces to tidy up all of the AI's fuck ups, while also being responsible for its output. Companies work out the possible cost savings of replacing workers with AI, and weigh it up against the likely loss of customers/sales.
@@ -48,6 +50,8 @@ We become detached from our work, feel less engaged, while still feeling stresse
 We're being made to take responsibility without control. Intensified work means it is harder to keep going back and checking output and it's easier to just accept it naively. But then workers will get in trouble for the output of the tool.
 
 ---
+
+## Conclusion
 
 I didn't really write this with specific solutions or ideas in my head, but I've been thinking about this for a little while and it was rather cathartic to write. I feel exhausted all the time, and it pains me to see so many other people in the same position. We are all feeling lonely, lost, drained. I feel furious at the people who encourage and develop these systems.
 
